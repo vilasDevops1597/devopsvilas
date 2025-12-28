@@ -29,7 +29,7 @@ I'm passionate about creating scalable, reliable, and secure systems that make s
 
 ## 📫 Connect with Me  
 <p align="left">
-<a href="www.linkedin.com/in/vilas-khandagale" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/vilas-khandagale/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:vilaskhandagale1597@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
